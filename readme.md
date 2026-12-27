@@ -1,8 +1,16 @@
 # CACC UFPA
 
-![Logo](../cacc.jpg)
+![Logo](cacc.jpg)
 
-O **Centro Acadêmico de Ciência da Computação** (CACC) da Universidade Federal do Pará é a livre associação dos estudantes do curso de Bacharelado em Ciência da Computação na UFPA.
+Boas vindas ao perfil do **Centro Acadêmico de Ciência da Computação** da Universidade Federal do Pará!
 
-[Beacon](https://github.com/ufpa-cacc/beacon)
+O **CACC-UFPA** é a associação dos estudantes do curso de Bacharelado em Ciência da Computação na UFPA, e uma das nossas funções é visar pelo aprimoramento do nível de ensino, pesquisa e extensão no âmbito do curso.
+
+Para isso, organizamos projetos e materiais abertos ao público.
+
+[Site](https://ufpacacc.com/)
+
+[Guia de estudo](https://github.com/cacc-ufpa/beacon)
+
+[Estatuto do CACC](https://cacc-ufpa.github.io/.github/statute.pdf)
 
