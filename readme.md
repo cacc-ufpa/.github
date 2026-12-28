@@ -19,6 +19,7 @@ Olá! Essa é a organização do **Centro Acadêmico de Ciência da Computação
 
 Você encontrará projetos e materiais de estudo e de apoio organizados pelo CACC, tudo de forma **aberta** e **colaborativa**.
 
+
 ### # Por onde começar?
 
 [**beacon**](https://github.com/cacc-ufpa/beacon)  
@@ -58,11 +59,10 @@ A internet costumava ter mais lugares assim. A gente gostaria de manter pelo men
 </div>
 
 <p align="center">
-  <samp>───────────────────────────────────</samp>
+    <img src="https://raw.githubusercontent.com/cacc-ufpa/.github/main/profile/assets/lain-iwakura.gif" width="180" alt="Lain" />
 </p>
 
 <div align="center">
-  <br>
   <samp>
     feito por estudantes, às margens do rio Guamá.<br>
     Belém, Pará, Amazônia, Brasil.
