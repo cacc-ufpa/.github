@@ -47,7 +47,6 @@ A internet costumava ter mais lugares assim. A gente gostaria de manter pelo men
 ---
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/cacc-ufpa/.github/main/profile/assets/lain-iwakura.gif" width="180" alt="Lain" />
   <br>
   <em>
     O GitHub do CACC existe pra guardar um pouco da memória de quem passou pela Computação da UFPA.
@@ -60,11 +59,10 @@ A internet costumava ter mais lugares assim. A gente gostaria de manter pelo men
 </div>
 
 <p align="center">
-  <samp>───────────────────────────────────</samp>
+    <img src="https://raw.githubusercontent.com/cacc-ufpa/.github/main/profile/assets/lain-iwakura.gif" width="180" alt="Lain" />
 </p>
 
 <div align="center">
-  <br>
   <samp>
     feito por estudantes, às margens do rio Guamá.<br>
     Belém, Pará, Amazônia, Brasil.
