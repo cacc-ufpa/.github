@@ -1,6 +1,6 @@
 <div align="center">
   <br>
-  <img src="https://raw.githubusercontent.com/cacc-ufpa/site/main/public/favicon-512x512.png" alt="CACC UFPA" width="90" />
+  <img src="logos/cacc-sem-fundo.svg" alt="CACC UFPA" width="90" />
   <br><br>
 
   <samp>
